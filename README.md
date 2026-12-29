@@ -17,6 +17,6 @@
 ### 1. MSE
 MSE atau Mean Squared Error (Kuadrat Tengah Galat) merupakan indikator yang mengukur selisih kuadrat rata-rata antara nilai prediksi dan nilai target aktual dalam kumpulan data. MSE menilai kualitas prediksi suatu model dengan mengukur seberapa dekat prediksi tersebut dengan nilai sebenarnya dari data.
 ### 2. Koefisien Determinasi (R Kuadrat)
-Koefisen Determinasi (dilambangkan dengan R kuadrat) merupakan indikator yang mengukur seberapa baik model sesuai dengan data dan seberapa baik model dapat memprediksi hasil di masa mendatang. Koefisien Determinasi mengukur seberapa besar variasi suatu variabel independen dapat dijelaskan oleh variabel independen dalam model tersebut.
+Koefisen Determinasi (dilambangkan dengan R kuadrat) merupakan indikator yang mengukur seberapa baik model sesuai dengan data dan seberapa baik model dapat memprediksi hasil di masa mendatang. Koefisien Determinasi mengukur seberapa besar variasi suatu variabel dependen dapat dijelaskan oleh variabel independen dalam model tersebut.
 
 Jika Anda memiliki saran atau feedback, jangan ragu untuk menghubungi saya melalui direct messages via LinkedIn: https://www.linkedin.com/in/evriza-ramadhan-maulana dan Email: adhonevriza@gmail.com
