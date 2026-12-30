@@ -47,7 +47,7 @@ A supervised machine learning project completed during **Data Series Fair 16.0 â
 
 ## Data Availability
 
-The raw dataset (`salary_data.csv`) is intentionally excluded from this repository. To reproduce the notebook, supply the corresponding workshop dataset (`employee_id`, `experience_years`, `salary`) locally.
+The included `salary_data.csv` (`100` rows, synthetic/workshop format with `employee_id` entries `EM_101`â€“`EM_200`) is provided for Data Series Fair 16.0 coursework reproducibility.
 
 ## Author
 
