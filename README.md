@@ -7,6 +7,7 @@ A supervised machine learning project completed during **Data Series Fair 16.0 â
 | File | Description |
 | :--- | :--- |
 | `salary_prediction.ipynb` | End-to-end Python notebook covering EDA, duplicate checking, trainâ€“test split, model training, visualization, and MSE/$R^2$ evaluation. |
+| `salary_data.csv` | Workshop dataset (`100` rows Ã— `3` columns: `employee_id`, `experience_years`, `salary`) loaded directly by the notebook. |
 | `aiml-summary-salary-prediction-analysis.pdf` | Presentation slides summarizing AI/ML concepts, underfitting vs. overfitting, and model comparison results. |
 
 ## Dataset & Preprocessing
@@ -42,8 +43,7 @@ A supervised machine learning project completed during **Data Series Fair 16.0 â
 
 1. Open `salary_prediction.ipynb` in Jupyter Notebook or Google Colab.
 2. Install required libraries (`pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`).
-3. Place `salary_data.csv` in your local working directory and update Cell 2 to load the local path: `pd.read_csv('salary_data.csv')`.
-4. Run all cells sequentially.
+3. Run all cells sequentiallyâ€”the notebook loads `salary_data.csv` directly from this repository.
 
 ## Data Availability
 
