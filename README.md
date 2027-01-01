@@ -31,13 +31,14 @@ A supervised machine learning project completed during **Data Series Fair 16.0 �
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
 | Linear Regression | 107,699.85 | 128,111.12 | 20,411.27 | 0.77 | 0.63 | Underfitting (non-linear trend) |
 | Decision Tree | **88.12** | 23,627.99 | 23,539.87 | **1.00** | 0.93 | Overfitting (largest gap) |
-| **Random Forest** | 3,737.44 | **21,744.73** | **18,007.29** | 0.99 | **0.94** | **Best generalization** |
+| **Random Forest** | 3,737.44 | **21,744.73** | **18,007.29** | 0.99 | **0.94** | **Best of the three** |
 
 ## Key Findings
 
 - Because salary grows non-linearly and plateaus at higher experience levels, **Linear Regression** underfits the data (Test $R^2 = 0.63$, Test MSE $= 128,111.12$).
 - **Decision Tree** memorizes the training set (Train MSE $= 88.12$, Train $R^2 = 1.00$), leading to the largest train–test MSE gap (`23,539.87`).
-- **Random Forest** performed best of the three models on this single split, achieving the lowest **Test MSE (`21,744.73`)**, highest **Test $R^2$ (`0.94`)**, and smallest **train–test MSE gap (`18,007.29`)**.
+- **Random Forest** performed best of the three models on this single split, with the lowest **Test MSE (`21,744.73`)**, highest **Test $R^2$ (`0.94`)**, and smallest **train–test MSE gap (`18,007.29`)**.
+- **Baseline check:** a simple quadratic regression performs on par with Random Forest under repeated 5-fold cross-validation (mean $R^2$ = `0.952` vs. `0.940`). With one predictor and 99 unique rows, the simpler model is the more practical choice.
 
 ## How to Run
 
