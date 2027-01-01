@@ -37,7 +37,7 @@ A supervised machine learning project completed during **Data Series Fair 16.0 �
 
 - Because salary grows non-linearly and plateaus at higher experience levels, **Linear Regression** underfits the data (Test $R^2 = 0.63$, Test MSE $= 128,111.12$).
 - **Decision Tree** memorizes the training set (Train MSE $= 88.12$, Train $R^2 = 1.00$), leading to the largest train–test MSE gap (`23,539.87`).
-- **Random Forest** is the best-performing model overall, achieving the lowest **Test MSE (`21,744.73`)**, highest **Test $R^2$ (`0.94`)**, and smallest **train–test MSE gap (`18,007.29`)**.
+- **Random Forest** performed best of the three models on this single split, achieving the lowest **Test MSE (`21,744.73`)**, highest **Test $R^2$ (`0.94`)**, and smallest **train–test MSE gap (`18,007.29`)**.
 
 ## How to Run
 
